@@ -21,8 +21,10 @@
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "LocalBusiness",
+        "@type": ["LocalBusiness", "HomeAndConstructionBusiness"],
         "name": "Olgaç Asansör",
+        "alternateName": ["Olgaç Asansör Gaziantep", "Gaziantep Asansör Olgaç"],
+        "description": "Gaziantep Şahinbey’de asansör montaj, aylık bakım, revizyon ve 7/24 arıza hizmeti. Firma sahibi İbrahim Olgaç.",
         "image": "https://olgacasansor.com.tr/assets/logo-full.jpg",
         "url": "https://olgacasansor.com.tr/",
         "telephone": "+905412675672",
@@ -33,7 +35,7 @@
           "streetAddress": "Güneş Mah. 87189. Sokak No: 40A",
           "addressLocality": "Şahinbey",
           "addressRegion": "Gaziantep",
-          "postalCode": "27070",
+          "postalCode": "27500",
           "addressCountry": "TR"
         },
         "geo": {
@@ -55,8 +57,20 @@
             "closes": "14:00"
           }
         ],
-        "areaServed": "Gaziantep",
-        "founder": "İbrahim OLGAÇ"
+        "areaServed": {
+          "@type": "City",
+          "name": "Gaziantep"
+        },
+        "founder": {
+          "@type": "Person",
+          "name": "İbrahim OLGAÇ"
+        },
+        "knowsAbout": [
+          "Gaziantep asansör montaj",
+          "asansör bakımı",
+          "asansör arıza",
+          "asansör revizyon"
+        ]
       }
     </script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -85,6 +99,7 @@
           </span>
         </a>
         <nav class="nav" id="ana-menu" aria-label="Ana menü">
+          <a href="#hakkimizda">Hakkımızda</a>
           <a href="#hizmetler">Hizmetler</a>
           <a href="#etiket">Etiket</a>
           <a href="#surec">Süreç</a>
@@ -107,11 +122,11 @@
         <div class="hero-glow" aria-hidden="true"></div>
         <div class="wrap hero-grid">
           <div class="hero-copy">
-            <p class="eyebrow">Olgaç Asansör · İbrahim OLGAÇ</p>
-            <h1>Binanızın asansörünü güvenle yukarı taşıyoruz.</h1>
+            <p class="eyebrow">Gaziantep · Şahinbey · İbrahim OLGAÇ</p>
+            <h1>Gaziantep’te asansörünüzü güvenle yukarı taşıyoruz.</h1>
             <p class="lead">
-              Yeni montajdan aylık bakıma, revizyondan 7/24 arızaya kadar tek ekip, yazılı teklif ve şeffaf fiyat.
-              Keşif ücretsizdir.
+              Olgaç Asansör, Gaziantep Şahinbey’de montaj, aylık bakım, revizyon ve 7/24 arıza hizmeti verir.
+              Keşif ücretsiz, teklif yazılıdır.
             </p>
             <div class="hero-cta">
               <a class="btn btn-primary btn-lg" href="#teklif">Ücretsiz keşif ve teklif</a>
@@ -322,7 +337,39 @@
         </div>
       </section>
 
-      <section class="section" id="guvence">
+      <section class="section" id="hakkimizda">
+        <div class="wrap split">
+          <div>
+            <p class="eyebrow">Hakkımızda</p>
+            <h2>Olgaç Asansör Gaziantep</h2>
+            <p>
+              Olgaç Asansör, firma sahibi <strong>İbrahim OLGAÇ</strong> tarafından Gaziantep’te kurulmuş bir asansör
+              montaj, bakım ve arıza firmasıdır. Ofisimiz Şahinbey Güneş Mahallesi’ndedir; Şahinbey, Şehitkamil ve
+              Gaziantep genelinde keşif, montaj ve 7/24 arıza için sahadayız.
+            </p>
+            <p>
+              Mardin veya başka illerdeki benzer isimli firmalarla bağımız yoktur. Resmi web sitemiz
+              <strong>olgacasansor.com.tr</strong>, iletişim hattımız <strong>0 541 267 56 72</strong>’dir.
+            </p>
+          </div>
+          <ul class="promise-list">
+            <li>
+              <strong>Konum</strong>
+              <span>Güneş Mah. 87189. Sokak No: 40A, Şahinbey / Gaziantep</span>
+            </li>
+            <li>
+              <strong>Hizmet</strong>
+              <span>Montaj, aylık bakım, revizyon, muayene hazırlık, 7/24 arıza</span>
+            </li>
+            <li>
+              <strong>İletişim</strong>
+              <span>İbrahim OLGAÇ · 0 541 267 56 72 · olgacasansor27@gmail.com</span>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="guvence">
         <div class="wrap split">
           <div>
             <p class="eyebrow">Olgaç güvencesi</p>
@@ -359,7 +406,7 @@
         </div>
       </section>
 
-      <section class="section section-alt" id="surec">
+      <section class="section" id="surec">
         <div class="wrap">
           <div class="section-head">
             <p class="eyebrow">Nasıl çalışır</p>
@@ -427,7 +474,14 @@
             </details>
             <details>
               <summary>Keşif ücretli mi?</summary>
-              <p>Hayır. Keşif ve teklif ücretsizdir.</p>
+              <p>Hayır. Gaziantep içinde keşif ve teklif ücretsizdir.</p>
+            </details>
+            <details>
+              <summary>Olgaç Asansör nerede, Gaziantep’te hizmet veriyor musunuz?</summary>
+              <p>
+                Evet. Olgaç Asansör Gaziantep Şahinbey’dedir: Güneş Mah. 87189. Sokak No: 40A. Firma sahibi İbrahim
+                Olgaç’tır. Mardin’deki benzer isimli firmalarla ilgimiz yoktur.
+              </p>
             </details>
           </div>
         </div>
